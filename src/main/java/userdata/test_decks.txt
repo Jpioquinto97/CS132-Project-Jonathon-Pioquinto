@@ -1,0 +1,34 @@
+HISTORY
+END_HISTORY
+DECK:Java Basics
+What is a variable?|A named container that stores a value in memory.|EASY
+What is a loop?|A control structure that repeats a block of code while a condition is true.|EASY
+What is a class?|A blueprint for creating objects that defines fields and methods.|MEDIUM
+What is inheritance?|A mechanism where a child class acquires the properties and methods of a parent class.|MEDIUM
+What is a lambda expression?|A short block of code that takes in parameters and returns a value, used to implement functional interfaces.|HARD
+What is a functional interface?|An interface with exactly one abstract method, used as the target type for lambda expressions.|HARD
+END_DECK
+DECK:U.S. History
+What year did the US declare independence?|1776|EASY
+Who was the first President?|George Washington|EASY
+What was the Civil War fought over?|Primarily slavery and states rights, from 1861 to 1865.|MEDIUM
+What was the Manhattan Project?|A secret WWII research program that developed the first nuclear weapons.|HARD
+END_DECK
+DECK:Math
+What is the Pythagorean theorem?|a squared + b squared = c squared|EASY
+What is the area of a circle?|A = pi * r squared|EASY
+What is a prime number?|A number greater than 1 with no divisors other than 1 and itself.|MEDIUM
+What is the quadratic formula?|x = (-b plus or minus sqrt(b²-4ac)) / 2a|HARD
+END_DECK
+DECK:Science
+What is photosynthesis?|Plants convert sunlight, water, and CO2 into glucose and oxygen.|EASY
+What is Newtons second law?|Force equals mass times acceleration: F = ma.|EASY
+What is DNA?|Deoxyribonucleic acid - carries genetic instructions for living organisms.|MEDIUM
+What is the theory of relativity?|Space and time are linked, and mass and energy are equivalent: E=mc squared.|HARD
+END_DECK
+DECK:Geography
+What is the capital of France?|Paris|EASY
+What is the longest river in the world?|The Nile River in Africa.|EASY
+What are the seven continents?|Africa, Antarctica, Asia, Australia, Europe, North America, South America.|MEDIUM
+What is the Ring of Fire?|A region around the Pacific Ocean with high volcanic and seismic activity.|HARD
+END_DECK
